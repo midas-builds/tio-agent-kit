@@ -105,6 +105,33 @@ nunca inventar preço, avaliação ou vendidos; verificar antes de
 publicar; fallback em cada passo; produto morto sai de todo lugar;
 divulgar o link de afiliado; marcar conteúdo gerado por IA.
 
+## Español
+
+Kit abierto para gestionar un negocio de ofertas y afiliados con un agente
+de IA, de forma honesta y determinista. Extraído de un sistema real que
+funciona cada día en Brasil: el sistema de producción es privado; aquí
+están las piezas genéricas. Incluye guardas en Rust sin dependencias
+(reintentos, deduplicación, ventanas de publicación, enlaces caídos y textos
+basados solo en datos verificados), una plantilla de sitio de afiliados con
+un catálogo de demostración y un validador, y una guía para trabajar con tu
+agente. El agente preferido es **Muse, de Meta**, pero funciona con Hermes,
+OpenClaw y otros. Las seis reglas de honestidad son innegociables:
+
+1. **Nunca inventes pruebas.** Muestra precios, valoraciones y cifras de
+   ventas solo cuando se hayan verificado en la fuente justo antes de publicar.
+2. **Verifica antes de publicar.** Vuelve a comprobar las existencias, el
+   precio y el estado del programa de afiliados en el mismo ciclo.
+3. **Cada paso tiene una alternativa.** Si falla una llamada al modelo, usa
+   una plantilla; si falla una comprobación, vuelve a comprobar; si pierdes
+   una ventana, espera a la siguiente. Nada bloquea el flujo y no se publica
+   nada sin verificar para llenar un espacio.
+4. **Retira de todas partes.** Un producto o enlace confirmado como caído
+   desaparece del sitio y de todos los canales, no solo del que lo detectó.
+5. **Indica que el enlace es de afiliado.** Los lectores deben saber siempre
+   que lo es y que no les cuesta nada adicional.
+6. **Etiqueta el contenido generado por IA** siempre que la plataforma
+   ofrezca esa etiqueta.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
