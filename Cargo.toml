@@ -1,10 +1,10 @@
 [package]
-name = "tio-engine-oss"
+name = "tio-agent-kit"
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
-description = "Small, dependency-free Rust utilities for agentic automation: retry with backoff, deduplication, publishing windows, link checks and copy formatting."
-repository = "https://github.com/correadigital77/tio-engine-oss"
+description = "Open kit to run an affiliate deals business with an AI agent: deterministic Rust guardrails, honest curation rules and a site template."
+repository = "https://github.com/correadigital77/tio-agent-kit"
 keywords = ["automation", "agent", "retry", "scheduling", "deduplication"]
 categories = ["command-line-utilities"]
 

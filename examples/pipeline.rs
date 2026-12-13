@@ -1,11 +1,11 @@
 //! Tiny end-to-end demo: schedule gate, dedup claim, fallback copy,
 //! link classification, and a retry delay, wired together.
 
-use tio_engine_oss::copy::{fallback_caption, ProductFacts};
-use tio_engine_oss::dedup::DedupGuard;
-use tio_engine_oss::links::{action_for, classify_http_status};
-use tio_engine_oss::retry::Backoff;
-use tio_engine_oss::schedule::{DailySchedule, Decision, Window};
+use tio_agent_kit::copy::{fallback_caption, ProductFacts};
+use tio_agent_kit::dedup::DedupGuard;
+use tio_agent_kit::links::{action_for, classify_http_status};
+use tio_agent_kit::retry::Backoff;
+use tio_agent_kit::schedule::{DailySchedule, Decision, Window};
 
 fn main() {
     let schedule = DailySchedule {
