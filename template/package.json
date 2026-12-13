@@ -1,0 +1,15 @@
+{
+  "description": "Template leve de site de achadinhos/afiliados: catálogo JSON validado + gerador estático sem dependências.",
+  "engines": {
+    "node": ">=20"
+  },
+  "name": "affiliate-site-template",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/validate.mjs catalog.example.json && node scripts/build.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "validate": "node scripts/validate.mjs catalog.example.json"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
