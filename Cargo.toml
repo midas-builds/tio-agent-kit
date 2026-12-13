@@ -1,0 +1,11 @@
+[package]
+name = "tio-engine-oss"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Small, dependency-free Rust utilities for agentic automation: retry with backoff, deduplication, publishing windows, link checks and copy formatting."
+repository = "https://github.com/correadigital77/tio-engine-oss"
+keywords = ["automation", "agent", "retry", "scheduling", "deduplication"]
+categories = ["command-line-utilities"]
+
+[dependencies]
